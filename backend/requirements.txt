@@ -1,0 +1,6 @@
+fastapi
+sqlmodel
+python-dotenv
+uvicorn
+openai<1.0
+requests

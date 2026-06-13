@@ -1,0 +1,27 @@
+{
+  "project_name": "Xeno Mini CRM",
+  "status": "Scaffolding",
+  "core_tech": {
+    "backend": "FastAPI",
+    "frontend": "Next.js",
+    "database": "PostgreSQL",
+    "ai": "OpenAI GPT-4o"
+  },
+  "deliverables": [
+    "Hosted Product URL",
+    "Code Repository (GitHub)",
+    "5-6 Minute Walkthrough Video"
+  ],
+  "context_pointers": {
+    "schema": "spec/database_schema.md",
+    "api": "spec/api_spec.md",
+    "design": "spec/design.md",
+    "requirements": "spec/requirements.md",
+    "plan": "spec/implementation_plan.md"
+  },
+  "decisions": {
+    "ui_style": "Classic AI-Assisted UI",
+    "architecture": "Two-service callback loop",
+    "stub_strategy": "Separate FastAPI service with async background tasks"
+  }
+}

@@ -1,0 +1,35 @@
+# Node dependencies
+node_modules/
+.next/
+out/
+build/
+
+# Python virtual environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database
+*.db
+*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE & temporary directories
+.codex/
+.agents/
+.idea/
+.vscode/
+.gemini/
